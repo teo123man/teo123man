@@ -6,7 +6,7 @@ CS graduate from **Sabancı University**, working as a Software Product Design E
 
 ## What I've built
 
-**📚 InfoGuide**: RAG question answering over corporate documents with cited sources (private repo, happy to walk through it). FastAPI backend with hybrid retrieval (FAISS + BM25, multi-query RRF), BGE-M3 embeddings, cross-encoder reranking, GPT-4o-mini generation. React chat frontend.
+**📚 InfoGuide**: RAG question answering over corporate documents with cited sources (private repo, happy to walk through it). FastAPI backend with hybrid retrieval (FAISS + BM25, multi-query RRF), BGE-M3 embeddings, cross-encoder reranking. React chat frontend.
 *My part:* the NotebookLM-style, multi-session chat interface with citations that jump to the exact page of the source document, and the FinanceBench retrieval evaluation - adapting the corpus into the pipeline's retrieval format (fixed-size overlapping chunking, rebuilt Chroma and BM25 indices), running top-k recall–precision analysis via SLURM on the university HPC cluster, and catching that previously reported results came from a different dataset than claimed.
 
 **🧠 [fit-my-resume](https://github.com/eka026/fit-my-resume)**: resume-job matching with a Qwen2.5-7B student fine-tuned with QLoRA on DeepSeek teacher scores (team project).
