@@ -6,11 +6,11 @@ CS graduate from **Sabancı University** (Istanbul, June 2026), working as a Sof
 
 ## What I've built
 
-**📄 InfoGuide — RAG document search for banking governance documents** (graduation project for Akbank; code is university-hosted, happy to walk through it)
-Evidence-grounded question answering over banking policy documents. *My part:* rebuilt the dense (Chroma) and sparse (BM25) retrieval indices, built the retrieval evaluation harness (NDCG@10, Precision, Recall, F1) and ran top-k experiments to tune retrieval quality, extended evaluation to the full 150-question FinanceBench set — catching that previously reported results actually came from a different dataset — and built the React frontend.
+**📚 InfoGuide** — RAG question answering over corporate documents (PDF/DOCX/TXT) with cited sources (graduation project with AFRI Lab; private repo, happy to walk through it). FastAPI backend with hybrid retrieval (FAISS + BM25, multi-query RRF), BGE-M3 embeddings, cross-encoder reranking, GPT-4o-mini generation; React chat frontend.
+*My part:* the chat interface — NotebookLM-style, multi-session, with citations that jump to the exact page of the source document; and the FinanceBench retrieval evaluation (150 questions, NDCG@10/Precision/Recall) — adapting the corpus into the pipeline's retrieval format (fixed-size overlapping chunking, rebuilt Chroma and BM25 indices), running top-k recall–precision analysis via SLURM on the university HPC cluster, and catching that previously reported results came from a different dataset than claimed.
 
-**🧠 [fit-my-resume](https://github.com/eka026/fit-my-resume)** — fine-tuned LLM system for resume–job matching (team project).
-*My part:* designed and built the baseline evaluation pipeline — BM25, Sentence-Transformer, and zero-shot Qwen baselines with Pearson/Spearman/MAE on the validation set — so the fine-tuned model's gains were measured against an honest reference point.
+**🧠 [fit-my-resume](https://github.com/eka026/fit-my-resume)** — resume–job matching via a Qwen2.5-7B student fine-tuned with QLoRA on DeepSeek teacher scores (team project).
+*My part:* designed and built the baseline evaluation pipeline — BM25, Sentence-Transformer, and zero-shot Qwen baselines with Pearson/Spearman/MAE — so the fine-tuned model's gains (0.635 → 0.816 Pearson on the held-out test set) were measured against an honest reference point.
 
 **🎵 [Automatic music transcription](https://github.com/umutyunusoglu/CS-415-Deep-Learning)** — deep learning course project: polyphonic audio (Slakh2100) to instrument-specific MIDI (team).
 *My part:* training pipeline groundwork — train/validation split design and test setup.
